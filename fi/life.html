@@ -46,37 +46,43 @@
   <link rel="stylesheet" href="../css/style.css">
 
   <!-- Données structurées : les deux événements annuels -->
+  <!-- Données structurées de l'événement pour Google. startDate et endDate :
+       mettre la date du prochain 10 janvier chaque année. La fête Awilé sera
+       ajoutée quand sa date exacte sera connue (Google exige une date précise). -->
   <script type="application/ld+json">
-  [
-    {
-      "@context": "https://schema.org",
-      "@type": "Event",
-      "name": "Awilé-juhla",
-      "description": "Ahémé-järven jumalatar Awilélle omistettu vuotuinen seremonia, joka pidetään joka helmikuu Possotomèssa, Beninissä.",
-      "eventSchedule": { "@type": "Schedule", "repeatFrequency": "P1Y", "byMonth": 2 },
-      "location": {
-        "@type": "Place",
-        "name": "Possotomè",
-        "address": { "@type": "PostalAddress", "addressLocality": "Possotomè", "addressRegion": "Mono", "addressCountry": "BJ" }
-      },
-      "image": "https://visitpossotome.com/img/awile1.jpg",
-      "url": "https://visitpossotome.com/fi/life"
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Kuninkaallinen seremonia 10. tammikuuta",
+    "description": "Joka vuosi 10. tammikuuta kuningas Ayolomi Laté II kokoaa Possotomèn kymmenen kylää kansalliseen vodun-juhlaan.",
+    "startDate": "2027-01-10",
+    "endDate": "2027-01-10",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventSchedule": {
+      "@type": "Schedule",
+      "repeatFrequency": "P1Y",
+      "byMonth": 1,
+      "byMonthDay": 10
     },
-    {
-      "@context": "https://schema.org",
-      "@type": "Event",
-      "name": "Kuninkaallinen seremonia 10. tammikuuta",
-      "description": "Joka vuosi 10. tammikuuta kuningas Ayolomi Laté II kokoaa Possotomèn kymmenen kylää kansalliseen vodun-juhlaan.",
-      "eventSchedule": { "@type": "Schedule", "repeatFrequency": "P1Y", "byMonth": 1, "byMonthDay": 10 },
-      "location": {
-        "@type": "Place",
-        "name": "Possotomè",
-        "address": { "@type": "PostalAddress", "addressLocality": "Possotomè", "addressRegion": "Mono", "addressCountry": "BJ" }
-      },
-      "image": "https://visitpossotome.com/img/posso.jpg",
-      "url": "https://visitpossotome.com/fi/life"
-    }
-  ]
+    "location": {
+      "@type": "Place",
+      "name": "Possotomè",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Possotomè",
+        "addressRegion": "Mono",
+        "addressCountry": "BJ"
+      }
+    },
+    "organizer": {
+      "@type": "Person",
+      "name": "Ayolomi Laté II"
+    },
+    "image": "https://visitpossotome.com/img/posso.jpg",
+    "url": "https://visitpossotome.com/fi/life",
+    "inLanguage": "fi"
+  }
   </script>
 </head>
 <body>
