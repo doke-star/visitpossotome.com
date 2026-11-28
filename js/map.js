@@ -19,8 +19,93 @@
 (function () {
   'use strict';
 
-  var FR = (document.documentElement.lang || 'en').toLowerCase().indexOf('fr') === 0;
-  function t(v) { return typeof v === 'string' ? v : (FR ? v.fr : v.en); }
+  /* Langue de la page : en, fr ou fi (attribut lang de <html>) */
+  var LANG = (document.documentElement.lang || 'en').toLowerCase().slice(0, 2);
+
+  /* Traductions finnoises, rangées par texte anglais. Pour un nouveau
+     lieu, ajouter ici la ligne « 'texte anglais': 'suomeksi' ». */
+  var FI = {
+    'Villages': 'Kylät',
+    'Heritage & markets': 'Kulttuuriperintö ja torit',
+    'Sleep, eat & drink': 'Majoitus, ruoka ja juoma',
+    'Community life': 'Yhteisön elämä',
+    'Schools': 'Koulut',
+    'The northernmost village of the arrondissement.': 'Piirikunnan pohjoisin kylä.',
+    'Home of the Centre Vinidogan and the sisters\' Catholic school, close to Chez Théo.': 'Centre Vinidoganin ja nunnien katolisen koulun kylä, lähellä Chez Théota.',
+    'On the lakeshore, next to Possotomè Centre.': 'Järven rannalla, Possotomè Centren vieressä.',
+    'Home of the Yénawa market, the big market of the arrondissement.': 'Yénawan torin kylä; tori on piirikunnan suurin.',
+    'Joined to Ouassa-Kpodji at the Yénawa market.': 'Kasvanut yhteen Ouassa-Kpodjin kanssa Yénawan torin kohdalla.',
+    'Possotomè Centre': 'Possotomè Centre',
+    'The heart of the arrondissement: UJAP, health centre, CACE Sunday evenings. Kotafon is spoken here.': 'Piirikunnan sydän: UJAP, terveyskeskus ja CACE:n sunnuntai-illat. Täällä puhutaan kotafonia.',
+    'Neighbour of Possotomè Centre; on its other side lie the two Sèhomi villages.': 'Possotomè Centren naapuri; toisella puolella ovat Sèhomin kaksi kylää.',
+    'Next to the Gassiagamè barter market.': 'Gassiagamèn vaihtokauppatorin vieressä.',
+    'Lakeshore village of the Sèhomi area.': 'Sèhomin alueen järvenrantakylä.',
+    'The southernmost village of the arrondissement.': 'Piirikunnan eteläisin kylä.',
+    'Thermal spring': 'Kuuma lähde',
+    'Where the hot mineral water of Possotomè rises from the ground.': 'Paikka, jossa Possotomèn kuuma mineraalivesi nousee maasta.',
+    'About the springs': 'Tietoa lähteistä',
+    'Royal palace of King Ayolomi Laté II': 'Kuningas Ayolomi Laté II:n palatsi',
+    'Seat of the traditional authority of the ten villages.': 'Kymmenen kylän perinteisen vallan keskus.',
+    'About the king': 'Tietoa kuninkaasta',
+    'The Voodoo village': 'Voodoo-kylä',
+    'A place to discover Vodoun deities, temples and rites with a guide.': 'Paikka, jossa voi tutustua oppaan kanssa vodun-jumaluuksiin, temppeleihin ja riitteihin.',
+    'Find a guide': 'Löydä opas',
+    'A Vodoun convent. A place of worship: visit only when invited.': 'Vodun-luostari. Palvontapaikka: vieraile vain kutsusta.',
+    'Yénawa market': 'Yénawan tori',
+    'The big market of the arrondissement, on the roadside between Ouassa-Kpodji and Zinhouegoh.': 'Piirikunnan suuri tori tien varressa Ouassa-Kpodjin ja Zinhouegohin välissä.',
+    'Directions': 'Reittiohjeet',
+    'Gassiagamè barter market': 'Gassiagamèn vaihtokauppatori',
+    'Foodstuffs exchanged for foodstuffs, without money, in Sèhomi.': 'Sèhomissa ruokatarvikkeita vaihdetaan toisiin ilman rahaa.',
+    'Catholic parish of Possotomè.': 'Possotomèn katolinen seurakunta.',
+    'Catholic church in the north of the arrondissement.': 'Katolinen kirkko piirikunnan pohjoisosassa.',
+    'Ecolodge and restaurant on stilts over the lake.': 'Ekolodge ja paalujen varaan järven ylle rakennettu ravintola.',
+    'Plan your stay': 'Suunnittele majoitus',
+    'Thermal baths and pool, a few steps north of the lodge.': 'Kylpylä ja uima-allas muutaman askeleen päässä lodgesta pohjoiseen.',
+    'Website': 'Verkkosivusto',
+    'The historic hotel, opened in 1986 on the lakeshore.': 'Historiallinen hotelli, avattu järven rannalle vuonna 1986.',
+    'Gîte de Possotomè (Eco-Bénin)': 'Gîte de Possotomè (Eco-Bénin)',
+    'Community-run gîte for 25 people.': 'Yhteisön ylläpitämä 25 hengen majatalo.',
+    'Bar-restaurant and campsite of the eco-village, on the lakeshore.': 'Ekokylän baari-ravintola ja leirintäalue järven rannalla.',
+    'Where to eat': 'Ruokailu',
+    'Restaurant Sêhominou, Mama Dakouin': 'Restaurant Sêhominou, Mama Dakouin',
+    'The best dakouin around.': 'Seudun paras dakouin.',
+    'Restaurant and lounge on the lake beach.': 'Ravintola ja lounge järven rannalla.',
+    'Chez Quelqu\'un beach': 'Chez Quelqu\'un -ranta',
+    'A beach bar by the "two lakes", west of the villages.': 'Rantabaari ”kahden järven” äärellä kylien länsipuolella.',
+    'Refreshment bar facing the Yénawa market, across the road.': 'Virvokebaari tien toisella puolella Yénawan toria vastapäätä.',
+    'Bar in Ouassa-Kpodji.': 'Baari Ouassa-Kpodjissa.',
+    'Restaurant in Possotomè Centre.': 'Ravintola Possotomè Centressä.',
+    'Restaurant and guest rooms, formerly known as the Palais des jeunes.': 'Ravintola ja majoitushuoneita; aiemmin nimeltään Palais des jeunes.',
+    'UJAP headquarters': 'UJAP:n päämaja',
+    'Union des Jeunes de l\'Arrondissement de Possotomè, since 1999.': 'Union des Jeunes de l\'Arrondissement de Possotomè, vuodesta 1999.',
+    'About the UJAP': 'Tietoa UJAP:sta',
+    'The voice of the Mono region, in local languages.': 'Monon alueen ääni paikallisilla kielillä.',
+    'About the radio': 'Tietoa radiosta',
+    'Centre de Nutrition Vinidogan': 'Centre de Nutrition Vinidogan',
+    'Nutrition centre for children, in Hounnontin.': 'Lasten ravitsemuskeskus Hounnontinissa.',
+    'How to help': 'Näin voit auttaa',
+    'Arrondissement office': 'Piirikunnan virasto',
+    'Office of the Head of Arrondissement.': 'Piirikunnanjohtajan virasto.',
+    'Health centre': 'Terveyskeskus',
+    'Arrondissement health centre, across from the UJAP.': 'Piirikunnan terveyskeskus UJAP:ta vastapäätä.',
+    'SOBEBRA mineral water plant': 'SOBEBRAn mineraalivesitehdas',
+    'Where the thermal water is bottled under the Possotomè brand.': 'Täällä lähdevesi pullotetaan Possotomè-merkillä.',
+    'Agroecology farm founded in 2012 by Ignace Djossa and his father.': 'Ignace Djossan ja hänen isänsä vuonna 2012 perustama agroekologinen tila.',
+    'Visit the farm': 'Vieraile tilalla',
+    'The sisters\' Catholic school, in Hounnontin.': 'Nunnien katolinen koulu Hounnontinissa.',
+    'School in Ouassa-Tokpa.': 'Koulu Ouassa-Tokpassa.',
+    'Public primary school.': 'Julkinen alakoulu.',
+    'See Possotomè within Benin': 'Näytä Possotomè Beninin kartalla',
+    'Back to the villages': 'Takaisin kyliin',
+    'Show or hide a category': 'Näytä tai piilota luokka'
+  };
+
+  function t(v) {
+    if (typeof v === 'string') return v;
+    if (LANG === 'fr') return v.fr;
+    if (LANG === 'fi') return FI[v.en] || v.en;
+    return v.en;
+  }
 
   /* Les couleurs viennent des variables CSS --carte-* de style.css */
   var CATS = [

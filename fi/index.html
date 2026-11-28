@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit Possotomè | Matkailu, kulttuuri ja Ahémé-järvi Bopassa, Beninissä</title>
+  <meta name="description" content="Visit Possotomè: tutustu kulttuuriin, matkailuun, järvielämään ja yhteisöön Ahémé-järven rannalla Beninissä, Länsi-Afrikassa.">
+  <meta name="theme-color" content="#185FA5">
+  <link rel="canonical" href="https://visitpossotome.com/fi/">
+  <link rel="alternate" hreflang="en" href="https://visitpossotome.com/">
+  <link rel="alternate" hreflang="fr" href="https://visitpossotome.com/fr/">
+  <link rel="alternate" hreflang="fi" href="https://visitpossotome.com/fi/">
+  <link rel="alternate" hreflang="x-default" href="https://visitpossotome.com/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Visit Possotomè">
+  <meta property="og:title" content="Visit Possotomè">
+  <meta property="og:description" content="Tutustu Possotomèen, kätkettyyn helmeen Ahémé-järven rannalla Beninissä.">
+  <meta property="og:url" content="https://visitpossotome.com/fi/">
+  <meta property="og:image" content="https://visitpossotome.com/img/possotome-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fi_FI">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icônes -->
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Visit Possotomè">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Polices + Bootstrap 5 + notre CSS unique -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="image" href="../img/hero.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Leaflet : carte interactive des villages (fond OpenStreetMap) -->
+  <link href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- Données structurées : le site et la destination -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Visit Possotomè",
+      "url": "https://visitpossotome.com/fi/",
+      "description": "Ikkuna Possotomèn elämään, kulttuuriin ja sieluun, Benin, Länsi-Afrikka.",
+      "inLanguage": "fi",
+      "author": { "@type": "Person", "name": "Djahou Oke" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "TouristDestination",
+      "name": "Possotomè",
+      "description": "Järvenrantapaikkakunta Ahémé-järven rannalla Etelä-Beninissä, tunnettu kuumista lähteistään, Awilé-juhlasta ja kymmenestä kylästään.",
+      "url": "https://visitpossotome.com/fi/",
+      "image": "https://visitpossotome.com/img/possotome-cover.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Possotomè",
+        "addressRegion": "Mono",
+        "addressCountry": "BJ"
+      },
+      "containedInPlace": { "@type": "AdministrativeArea", "name": "Bopan kunta, Monon departementti, Benin" },
+      "touristType": ["Kulttuuri", "Ekomatkailu", "Luonto"]
+    }
+  ]
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Siirry sisältöön</a>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar navbar-expand-lg sticky-top" aria-label="Päävalikko">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="../img/logo.svg" alt="Visit Possotomè" class="logo-img" width="220" height="60">
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#menuPrincipal"
+              aria-controls="menuPrincipal"
+              aria-expanded="false"
+              aria-label="Avaa valikko">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Etusivu</a></li>
+          <li class="nav-item"><a class="nav-link" href="life.html">Elämä Possotomèssa</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Galleria</a></li>
+          <li class="nav-item"><a class="nav-link" href="visit.html">Suunnittele matkasi</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Yhteystiedot</a></li>
+          <li class="nav-item"><a class="nav-link vp-lang" href="../index.html" lang="en" hreflang="en" aria-label="English version"><i class="bi bi-translate me-1" aria-hidden="true"></i>EN</a></li>
+          <li class="nav-item"><a class="nav-link vp-lang" href="../fr/index.html" lang="fr" hreflang="fr" aria-label="Version française"><i class="bi bi-translate me-1" aria-hidden="true"></i>FR</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+  <!-- ============================================
+       HERO
+       ============================================ -->
+  <section class="hero" aria-label="Tervetuloa">
+
+    <!-- Les slides — images en rotation (décoratives) -->
+    <div class="vp-hero-slide" aria-hidden="true"></div>
+    <div class="vp-hero-slide" aria-hidden="true"></div>
+    <div class="vp-hero-slide" aria-hidden="true"></div>
+    <div class="vp-hero-slide" aria-hidden="true"></div>
+    <div class="vp-hero-slide" aria-hidden="true"></div>
+    <div class="vp-hero-slide" aria-hidden="true"></div>
+
+    <!-- Couche sombre sur les images -->
+    <div class="vp-hero-overlay" aria-hidden="true"></div>
+
+    <!-- Contenu texte -->
+    <div class="vp-hero-content">
+
+      <div class="vp-hero-location"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i> Mono, Benin, Länsi-Afrikka</div>
+
+      <h1>Tervetuloa<br> <span>Possotomèen</span></h1>
+
+      <p class="vp-hero-description">Elävä pikkukaupunki Ahémé-järven rannalla, jossa vanhat perinteet, lämmin yhteisö ja luonnon parantava voima kohtaavat.</p>
+
+      <div class="vp-hero-buttons"><a href="life.html" class="vp-btn-hero-white">Tutustu kulttuuriin</a> <a href="gallery.html" class="vp-btn-hero-outline">Katso galleria</a></div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+       PROCHAIN ÉVÉNEMENT
+       Le contenu par défaut (cérémonie royale) est
+       remplacé par le script en bas de page selon
+       la date du jour.
+       ============================================ -->
+  <section class="vp-next-event" aria-labelledby="h-next-event">
+    <div class="container">
+      <div class="vp-next-event-card" id="nextEvent">
+        <div class="vp-next-event-date" aria-hidden="true"><span class="vp-next-event-day" id="nextEventDay">10</span> <span class="vp-next-event-month" id="nextEventMonth">Tammi</span></div>
+        <div class="vp-next-event-text">
+          <p class="vp-section-label mb-1"><i class="bi bi-calendar-event-fill me-1" aria-hidden="true"></i> Seuraava tapahtuma <span class="vp-next-event-countdown" id="nextEventCountdown"></span></p>
+          <h2 id="h-next-event" class="vp-next-event-title"><span id="nextEventTitle">Tammikuun kuninkaallinen seremonia</span></h2>
+          <p class="vp-next-event-desc" id="nextEventDesc">Joka vuosi 10. tammikuuta kuningas Ayolomi Laté II kokoaa Possotomèn kymmenen kylää kansalliseen vodun-juhlaan.</p>
+        </div>
+        <a id="nextEventLink" href="life.html#royal-ceremony" class="vp-btn-outline vp-next-event-btn">Lue lisää <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+      </div>
+      <p class="vp-next-event-more"><a href="life.html#agenda">Katso koko vuoden tapahtumakalenteri <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a></p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PRÉSENTATION
+       ============================================ -->
+  <section class="vp-section-intro" aria-labelledby="h-about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- Texte -->
+        <div class="col-lg-6">
+          <p class="vp-section-label">Tietoa Possotomèsta</p>
+          <h2 id="h-about">Järven ja ihmisten muovaama paikka</h2>
+          <p>Ahémé-järven rannalla Etelä-Beninissä sijaitseva Possotomè on yksi maan kätketyistä aarteista. Se tunnetaan kauas rajojensa ulkopuolelle luonnollisista kuumista lähteistään, ja sen elämässä sekoittuvat monet kansat, perinteet ja arjen tavat, joihin harva matkailija on päässyt tutustumaan.</p>
+          <p>Täällä järvi ei ole pelkkä maisema, vaan elämäntapa. Kalastajat lähtevät vesille ennen aamunkoittoa, lapset leikkivät rantavedessä, ja vanhukset kokoontuvat mangopuiden alle kertomaan tarinoita, jotka pitävät yhteisön koossa.</p>
+          <a href="life.html" class="vp-btn mt-2 d-inline-block">Tutustu elämään Possotomèssa <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></a>
+        </div>
+
+        <!-- Image -->
+        <div class="col-lg-6">
+          <img src="../img/lake4.jpg"
+               alt="Ahémé-järvi Possotomèn rannalta nähtynä"
+               class="vp-img-cover vp-img-h420 vp-rounded-lg vp-shadow"
+               loading="lazy" decoding="async">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CARTES
+       ============================================ -->
+  <section class="vp-section-cards" aria-labelledby="h-glimpse">
+    <div class="container">
+
+      <div class="vp-section-header">
+        <p class="vp-section-label">Kurkistus Possotomèen</p>
+        <h2 id="h-glimpse">Elämää, kulttuuria ja löytöjä</h2>
+        <p class="vp-section-sub">Kolme ikkunaa siihen, mikä tekee Possotomèsta ainutlaatuisen, kerrottuna täällä kasvaneen ihmisen silmin.</p>
+      </div>
+
+      <div class="vp-grid">
+
+        <!-- Carte 1 : vie autour du lac -->
+        <div>
+          <a href="life.html" class="vp-photo-card">
+            <img src="../img/lake3.jpg" alt="Elämää Ahémé-järvellä"
+                 class="vp-photo-card-img" loading="lazy" decoding="async">
+            <div class="vp-photo-card-body">
+              <span class="vp-tag">Arki</span>
+              <h3>Järvi, elämän rytmi</h3>
+              <p>Ennen auringonnousua kalastajat ovat jo vesillä. Elämä Possotomèssa kulkee Ahémé-järven rauhallisessa rytmissä.</p>
+              <span class="vp-photo-card-link">Lue lisää <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Carte 2 : traditions et fêtes -->
+        <div>
+          <a href="life.html" class="vp-photo-card">
+            <img src="../img/hero3.jpg" alt="Perinteinen juhla Possotomèssa"
+                 class="vp-photo-card-img" loading="lazy" decoding="async">
+            <div class="vp-photo-card-body">
+              <span class="vp-tag">Kulttuuri</span>
+              <h3>Perinteet, jotka eivät ole hiipuneet</h3>
+              <p>Awilé-juhlasta tammikuun kuninkaallisiin seremonioihin Possotomè vaalii perintöään ylpeydellä ja ilolla.</p>
+              <span class="vp-photo-card-link">Lue lisää <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Carte 3 : les gens -->
+        <div>
+          <a href="gallery.html" class="vp-photo-card">
+            <img src="../img/facefull.jpg" alt="Possotomèn ihmisiä"
+                 class="vp-photo-card-img" loading="lazy" decoding="async">
+            <div class="vp-photo-card-body">
+              <span class="vp-tag">Ihmiset</span>
+              <h3>Kasvoja täynnä tarinoita</h3>
+              <p>Possotomèn ihmiset ovat sen suurin aarre: lämpimiä, sitkeitä ja syvästi juurtuneita omaan kulttuuriinsa.</p>
+              <span class="vp-photo-card-link">Katso galleria <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CITATION
+       ============================================ -->
+  <section class="vp-section-quote" aria-label="Sivuston tekijän sitaatti">
+    <blockquote>”Possotomè ei tehnyt minusta sitä, mikä olen, sattumalta. Se muovasi minut järvellään, ihmisillään ja tarinoillaan. Tämä sivusto on minun tapani sanoa kiitos.”</blockquote>
+    <cite>Djahou Oke, syntynyt ja kasvanut Possotomèssa</cite>
+  </section>
+
+  <!-- ============================================
+       LOCALISATION
+       ============================================ -->
+  <section class="vp-section" aria-labelledby="h-location">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <h2 id="h-location">Missä Possotomè sijaitsee?</h2>
+        <p class="vp-location-text">Ahémé-järven rauhallisella rannalla Etelä-Beninissä sijaitseva Possotomè on kulttuurinen ja historiallinen matkakohde, joka tunnetaan kuumasta lähteestään, rikkaista perinteistään ja vilkkaasta yhteisöelämästään. Alue kuuluu Bopan kuntaan Monon departementissa, ja sen muodostaa joukko kyliä, joita yhdistävät yhteinen kulttuuri-identiteetti, esivanhempien perinteet ja vahvat yhteisön siteet.</p>
+      </div>
+
+      <!-- Carte interactive (Leaflet + OpenStreetMap).
+           Les points de la carte sont dans js/map.js -->
+      <div class="vp-map-block vp-map-block-home">
+        <div class="vp-map" data-vp-map role="region"
+             aria-label="Vuorovaikutteinen kartta Possotomèn kylistä ja kohteista"></div>
+        <noscript>
+          <p class="vp-map-note">Vuorovaikutteinen kartta vaatii JavaScriptin. Possotomè sijaitsee Ahémé-järven länsirannalla Bopan kunnassa.</p>
+        </noscript>
+        <div class="vp-map-legend" data-vp-map-legend></div>
+        <div class="vp-map-actions">
+          <button type="button" class="vp-btn-outline" data-vp-map-toggle>Näytä Possotomè Beninin kartalla</button>
+          <a href="https://www.google.com/maps/place/Possotom%C3%A9,+Bopa/" target="_blank" rel="noopener noreferrer">Reittiohjeet Google Mapsissa <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <p class="text-center mt-4 vp-location-caption"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i> Possotomè — Bopan kunta, Monon departementti, Beninin tasavalta</p>
+
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer>
+    <div class="container">
+      <div class="vp-footer-brand">Visit <span>Possotomè</span></div>
+      <p class="vp-footer-personal">Ikkuna Possotomèn elämään, kulttuuriin ja sieluun, Benin, Länsi-Afrikka.</p>
+      <hr class="vp-footer-divider">
+      <p class="vp-footer-bottom">&copy; 2026 Djahou Oke, Visit Possotomè &nbsp;|&nbsp; Benin, Länsi-Afrikka</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+
+  <!-- Carte interactive : Leaflet, puis nos points (js/map.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="../js/map.js" defer></script>
+
+  <!-- Prochain événement : choisit le rendez-vous le plus proche selon la date du jour -->
+  <script>
+    (function () {
+      // Chaque événement sait calculer sa prochaine date à partir d'une année.
+      var events = [
+        {
+          title: 'Tammikuun kuninkaallinen seremonia',
+          desc: 'Joka vuosi 10. tammikuuta kuningas Ayolomi Laté II kokoaa Possotomèn kymmenen kylää kansalliseen vodun-juhlaan.',
+          link: 'life.html#royal-ceremony',
+          month: 'Tammi',
+          day: '10',
+          next: function (y) { return new Date(y, 0, 10); }
+        },
+        {
+          title: 'Awilé-juhla',
+          desc: 'Helmikuussa Possotomè kunnioittaa Ahémé-järven jumalatar Awiléa: aattona tanssitaan Zandron tansseja, ja rannalla pidetään suuri seremonia.',
+          link: 'life.html#awile',
+          month: 'Helmi',
+          day: '',
+          // Le jour exact varie : on se base sur le 1er février.
+          next: function (y) { return new Date(y, 1, 1); },
+          lastDay: function (y) { return new Date(y, 2, 0); }
+        },
+        {
+          title: 'CACE:n kulttuuri-illat',
+          desc: 'Joka sunnuntai-ilta elokuussa runot, tanssi, musiikki ja tarinat täyttävät Possotomè Centren.',
+          link: 'life.html#cace',
+          month: 'Elo',
+          day: '',
+          // Premier dimanche d'août.
+          next: function (y) { var d = new Date(y, 7, 1); return new Date(y, 7, 1 + (7 - d.getDay()) % 7); },
+          lastDay: function (y) { return new Date(y, 8, 0); }
+        }
+      ];
+
+      // Retourne l'événement le plus proche pour une date donnée.
+      function pickNext(today) {
+        today = new Date(today);
+        today.setHours(0, 0, 0, 0);
+        var year = today.getFullYear();
+        var best = null;
+        events.forEach(function (ev) {
+          var start = ev.next(year);
+          var end = ev.lastDay ? ev.lastDay(year) : start;
+          // Événement en cours ? On le garde avec 0 jour d'attente.
+          if (today >= start && today <= end) {
+            if (!best || best.wait > 0) best = { ev: ev, date: start, wait: 0 };
+            return;
+          }
+          if (start < today) start = ev.next(year + 1);
+          var wait = Math.round((start - today) / 86400000);
+          if (!best || wait < best.wait) best = { ev: ev, date: start, wait: wait };
+        });
+        return best;
+      }
+      window.vpPickNextEvent = pickNext;
+
+      var best = pickNext(new Date());
+      if (!best) return;
+      var ev = best.ev;
+      document.getElementById('nextEventTitle').textContent = ev.title;
+      document.getElementById('nextEventDesc').textContent = ev.desc;
+      document.getElementById('nextEventLink').href = ev.link;
+      document.getElementById('nextEventMonth').textContent = ev.month;
+      document.getElementById('nextEventDay').textContent = ev.day || String(best.date.getFullYear());
+
+      var cd = document.getElementById('nextEventCountdown');
+      if (best.wait === 0) cd.textContent = '· käynnissä nyt';
+      else if (best.wait === 1) cd.textContent = '· huomenna';
+      else cd.textContent = '· ' + best.wait + ' päivän päästä';
+    })();
+  </script>
+
+</body>
+</html>

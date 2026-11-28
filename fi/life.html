@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elämä Possotomèssa | Visit Possotomè</title>
+  <meta name="description" content="Tutustu Possotomèn yhteisöelämään Beninissä: nuorisojärjestöt (UJAP, CACE, ADESCAP), kymmenen kylää, Awilé-juhla, kohteiden kartta ja piirikunnan historia.">
+  <meta name="theme-color" content="#185FA5">
+  <link rel="canonical" href="https://visitpossotome.com/fi/life">
+  <link rel="alternate" hreflang="en" href="https://visitpossotome.com/life">
+  <link rel="alternate" hreflang="fr" href="https://visitpossotome.com/fr/life">
+  <link rel="alternate" hreflang="fi" href="https://visitpossotome.com/fi/life">
+  <link rel="alternate" hreflang="x-default" href="https://visitpossotome.com/life">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Visit Possotomè">
+  <meta property="og:title" content="Elämä Possotomèssa | Kulttuuri ja yhteisö">
+  <meta property="og:description" content="Tutustu Possotomèn eloisaan yhteisöelämään Beninissä: nuorisojärjestöt, kymmenen kylää, juhlat ja perinteet.">
+  <meta property="og:url" content="https://visitpossotome.com/fi/life">
+  <meta property="og:image" content="https://visitpossotome.com/img/possotome-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fi_FI">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icônes -->
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Visit Possotomè">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Polices + Bootstrap 5 + notre CSS unique -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Leaflet : carte interactive des villages (fond OpenStreetMap) -->
+  <link href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- Données structurées : les deux événements annuels -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "Awilé-juhla",
+      "description": "Ahémé-järven jumalatar Awilélle omistettu vuotuinen seremonia, joka pidetään joka helmikuu Possotomèssa, Beninissä.",
+      "eventSchedule": { "@type": "Schedule", "repeatFrequency": "P1Y", "byMonth": 2 },
+      "location": {
+        "@type": "Place",
+        "name": "Possotomè",
+        "address": { "@type": "PostalAddress", "addressLocality": "Possotomè", "addressRegion": "Mono", "addressCountry": "BJ" }
+      },
+      "image": "https://visitpossotome.com/img/awile1.jpg",
+      "url": "https://visitpossotome.com/fi/life"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "Kuninkaallinen seremonia 10. tammikuuta",
+      "description": "Joka vuosi 10. tammikuuta kuningas Ayolomi Laté II kokoaa Possotomèn kymmenen kylää kansalliseen vodun-juhlaan.",
+      "eventSchedule": { "@type": "Schedule", "repeatFrequency": "P1Y", "byMonth": 1, "byMonthDay": 10 },
+      "location": {
+        "@type": "Place",
+        "name": "Possotomè",
+        "address": { "@type": "PostalAddress", "addressLocality": "Possotomè", "addressRegion": "Mono", "addressCountry": "BJ" }
+      },
+      "image": "https://visitpossotome.com/img/posso.jpg",
+      "url": "https://visitpossotome.com/fi/life"
+    }
+  ]
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Siirry sisältöön</a>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar navbar-expand-lg sticky-top" aria-label="Päävalikko">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="../img/logo.svg" alt="Visit Possotomè" class="logo-img" width="220" height="60">
+      </a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#menuPrincipal"
+              aria-controls="menuPrincipal"
+              aria-expanded="false"
+              aria-label="Avaa valikko">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Etusivu</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="life.html">Elämä Possotomèssa</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Galleria</a></li>
+          <li class="nav-item"><a class="nav-link" href="visit.html">Suunnittele matkasi</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Yhteystiedot</a></li>
+          <li class="nav-item"><a class="nav-link vp-lang" href="../life.html" lang="en" hreflang="en" aria-label="English version"><i class="bi bi-translate me-1" aria-hidden="true"></i>EN</a></li>
+          <li class="nav-item"><a class="nav-link vp-lang" href="../fr/life.html" lang="fr" hreflang="fr" aria-label="Version française"><i class="bi bi-translate me-1" aria-hidden="true"></i>FR</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+  <!-- ============================================
+       EN-TÊTE DE PAGE
+       ============================================ -->
+  <header class="vp-page-hero">
+    <span class="vp-tag mb-3 d-inline-block">Kulttuuri ja yhteisö</span>
+    <h1>Elämä Possotomèssa</h1>
+    <p>Järven ja lähteiden lisäksi Possotomè on ennen kaikkea sen ihmiset: heidän perinteensä, kielensä, juhlansa ja näkemyksensä tulevaisuudesta.</p>
+  </header>
+
+  <!-- ============================================
+       1. LE CHEF DE L'ARRONDISSEMENT
+       ============================================ -->
+  <section class="vp-section vp-section-white" aria-labelledby="h-leadership">
+    <div class="container">
+
+      <div class="vp-section-header">
+        <p class="vp-section-label">Johto</p>
+        <h2 id="h-leadership">Possotomèn piirikunnanjohtajan tervehdys</h2>
+      </div>
+
+      <div class="vp-person-card">
+        <img src="../img/marcel.jpg"
+             alt="Marcel Sossou, Possotomèn piirikunnanjohtaja, yllään Beninin värinen nauha"
+             class="vp-person-photo" width="180" height="200">
+        <div class="vp-person-text">
+          <h3>Marcel Sossou</h3>
+          <div class="vp-role-title">Piirikunnanjohtaja — valittu uudelleen 2026</div>
+          <p>”Possotomè on vuoropuhelun, solidaarisuuden ja sitkeyden maa. Kymmenen kyläämme, kielemme ja perinteemme eivät ole menneisyyden jäänteitä, vaan elävä perusta, jolle rakennamme yhdessä yhteisömme tulevaisuutta. Minulla on kunnia palvella tätä piirikuntaa uuden kauden ajan, ja olen sitoutunut siihen, että jokainen kylä, jokainen perhe ja jokainen nuori löytää paikkansa yhteisessä kehityksessämme.”</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+       2. L'UJAP + ADESCAP
+       ============================================ -->
+  <section class="vp-section-ujap" aria-labelledby="h-ujap">
+    <div class="container">
+
+      <div class="row align-items-start g-5">
+
+        <!-- Texte UJAP -->
+        <div class="col-lg-7">
+          <p class="vp-section-label">Nuoret ja yhteisö</p>
+          <img src="../img/ujap.jpg" alt="UJAP:n jäseniä Possotomèn nuorisotalon edessä"
+               class="vp-img-cover vp-img-h260 vp-img-top vp-rounded vp-mb"
+               loading="lazy" decoding="async">
+          <h2 id="h-ujap">UJAP (Union des Jeunes de l'Arrondissement de Possotomè)</h2>
+          <p>Vuonna 1999 perustettu UJAP luotiin foorumiksi, jossa kaikkien kymmenen kylän nuoret voivat keskustella yhteisöään koskevista asioista. 27 vuodessa siitä on kasvanut yksi Bopan kunnan vaikuttavimmista nuorisojärjestöistä.</p>
+          <p>Perustamisestaan lähtien UJAP on toiminut koulutuksen parissa: se järjestää lomakursseja ja kokeisiin valmentavaa tukea viimeisten luokkien oppilaille. Se järjestää <strong>Solidaarisuusturnauksen</strong> (urheilua), virkistyspäiviä, siivous- ja hygieniakampanjoita sekä yrittäjyyden ja digitaitojen koulutusta. Lisäksi se auttaa ratkaisemaan ristiriitoja nuorten kesken ja koko piirikunnassa.</p>
+          <p>UJAP ei ole koskaan toiminut yksin. Vuosien varrella se on tehnyt yhteistyötä ADESCAPin, Sobebran, kansalaisjärjestöjen Cambo les Bains ja AHSM, Radio Ahémé FM:n, Valorisation Agricole -yhdistyksen, Un Regard vers le Sud -yhdistyksen ja JCI:n kanssa, ja jokainen kumppanuus on vahvistanut sen kykyä palvella.</p>
+          <p class="vp-location-note"><i class="bi bi-geo-alt-fill me-1 vp-icon-accent" aria-hidden="true"></i> Päämaja on <strong>Centre Zabalkissa</strong>, Possotomèn nuorisotalossa, pääristeyksen lähellä Possotomèn terveyskeskusta vastapäätä.</p>
+        </div>
+
+        <!-- Cartes activités -->
+        <div class="col-lg-5">
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="vp-card vp-mini-card">
+                <div class="vp-ujap-icon mx-auto"><i class="bi bi-people-fill" aria-hidden="true"></i></div>
+                <h5>Yhteisön tapahtumat</h5>
+                <p>Virkistyspäiviä ja solidaarisuustoimintaa kaikissa kylissä.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="vp-card vp-mini-card">
+                <div class="vp-ujap-icon mx-auto"><i class="bi bi-book-fill" aria-hidden="true"></i></div>
+                <h5>Koulutuksen tuki</h5>
+                <p>Lomakursseja ja koevalmennusta vuodesta 1999.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="vp-card vp-mini-card">
+                <div class="vp-ujap-icon mx-auto"><i class="bi bi-trophy-fill" aria-hidden="true"></i></div>
+                <h5>Urheilu</h5>
+                <p>Vuosittainen Solidaarisuusturnaus, joka kokoaa yhteen kaikki kymmenen kylää.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="vp-card vp-mini-card">
+                <div class="vp-ujap-icon mx-auto"><i class="bi bi-lightbulb-fill" aria-hidden="true"></i></div>
+                <h5>Taidot ja koulutus</h5>
+                <p>Yrittäjyyttä, digitaitoja ja hygieniakampanjoita.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Liste des présidents -->
+          <div class="vp-card vp-card-padded mt-3">
+            <h5 class="vp-presidents-title"><i class="bi bi-person-badge-fill me-2 vp-icon-accent" aria-hidden="true"></i> Puheenjohtajat vuodesta 1999</h5>
+            <div class="vp-presidents">
+              <div class="vp-president-row"><span>Akodjinou Gustave</span><span class="vp-president-years">1999–2003</span></div>
+              <div class="vp-president-row"><span>Gbèlèmè Michel</span><span class="vp-president-years">2003-2005</span></div>
+              <div class="vp-president-row"><span>Kpohonsito Ignace</span><span class="vp-president-years">2005-2009</span></div>
+              <div class="vp-president-row"><span>Sagbo Martin</span><span class="vp-president-years">2009-2011</span></div>
+              <div class="vp-president-row"><span>Madokpon Armand</span><span class="vp-president-years">2011-2013</span></div>
+              <div class="vp-president-row"><span>Anato Rémy</span><span class="vp-president-years">2013-2015</span></div>
+              <div class="vp-president-row"><span>Sossou Marcel</span><span class="vp-president-years">2015-2021</span></div>
+              <div class="vp-president-row"><span>Tchakpali Mauriac</span><span class="vp-president-years">2021-2025</span></div>
+              <div class="vp-president-row"><span><strong>Houédanou Elysée</strong></span><span class="vp-president-years">2025–</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ADESCAP -->
+      <div class="row g-4 mt-4">
+        <div class="col-12">
+          <div class="vp-card">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="../img/adescap2.jpg" alt="ADESCAPin jäseniä koolla Possotomèssa"
+                     class="vp-adescap-img" loading="lazy" decoding="async">
+              </div>
+              <div class="col-md-8">
+                <div class="vp-adescap-text">
+                  <span class="vp-tag">Yhteisön kehitys — vanhempien järjestö</span>
+                  <h3>ADESCAP</h3>
+                  <p><strong>ADESCAP</strong> (Association pour le Développement Économique, Social et Culturel de l'Arrondissement de Possotomè) on UJAP:n vanhempien sukupolvien vastinjärjestö ja piirikunnan yhteisölähtöisen kehityksen selkäranka. Se edistää taloudellista, sosiaalista ja kulttuurista kehitystä kaikissa kymmenessä kylässä tukemalla paikallisia aloitteita, vahvistamalla instituutioita ja lisäämällä sukupolvien välistä solidaarisuutta. Yhdessä ADESCAP ja UJAP muodostavat yhtenäisen voiman Possotomèn kestävän tulevaisuuden puolesta: toinen luo suunnan, toinen tuo joka päivä nuorten energian ruohonjuuritasolle.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+       3. CACE — Culture & Youth
+       ============================================ -->
+  <section class="vp-section vp-section-white pb-3" id="cace" aria-labelledby="h-cace">
+    <div class="container">
+
+      <div class="vp-section-header">
+        <p class="vp-section-label">Nuoret ja kulttuuri</p>
+        <h2 id="h-cace">CACE (Cercle des Amis de la Culture et de l'Épanouissement)</h2>
+        <p class="vp-section-sub">Joka kesä elokuusta 2015 lähtien Possotomè herää sunnuntai-iltaisin eloon runojen, tanssin, musiikin ja tarinankerronnan myötä. Tämä kulttuurijuhla valaisee yhteisöä myöhään yöhön.</p>
+      </div>
+
+      <div class="row g-4 align-items-start">
+
+        <!-- Texte -->
+        <div class="col-lg-6">
+          <p>Possotomèn nuorisojärjestöjen innosta syntynyt <strong>CACE</strong> järjestää joka vuosi elo–syyskuussa kuukauden mittaisen kulttuuriohjelman, joka muuttaa paikkakunnan joka sunnuntai-ilta. Lukuesitykset, runot, laulu- ja soitinesitykset, koreografiat ja kansanperinne-esitykset täyttävät illat väreillä ja äänillä ja antavat nuorille näyttämön, jolla ilmaista itseään ja juhlistaa identiteettiään.</p>
+          <p>Tapahtumaa tukevat kunta, ADESCAP, Radio FM Ahémé ja yhteisön vapaaehtoiset, jotka uskovat kulttuurin voimaan kehityksen moottorina. UJAP:n lomakurssien ja Radio Ahémé FM:n nuorisolähetyksen ohella CACE on yksi niistä tukipilareista, jotka pitävät nuoret, sekä paikkakunnalle jääneet että lomiksi kotiin palanneet, aktiivisina, innostuneina ja yhteydessä juuriinsa.</p>
+          <p>Alun perin pienestä aloitteesta on kasvanut yksi Possotomèn odotetuimmista vuotuisista tapahtumista, ja nykyään se toimii UJAP:n kulttuurisiipenä. Jokaisen tapahtuman onnistuminen on suurelta osin sen kahden tunnetun juontajan ansiota, jotka jakavat lavan vuodesta toiseen: <strong>Prevert Djossou</strong> ja <strong>Djahou Oke</strong>.</p>
+
+          <!-- Hommage -->
+          <div class="vp-note">
+            <p><i class="bi bi-star-fill me-2 vp-icon-accent" aria-hidden="true"></i> Muistamme lämmöllä <strong>Parfait Davahia</strong>, CACE:n perustajapuheenjohtajaa ja yhtä sen omistautuneimmista tukijoista. Hän on poissa, mutta hänen perintönsä kulttuurityön ja Possotomèn kehityksen hyväksi elää. Hänen henkensä on mukana jokaisessa tapahtumassa.</p>
+          </div>
+
+          <!-- Fondateurs -->
+          <div class="mt-4">
+            <p class="vp-section-label mb-2">Perustajajäsenet</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="vp-language-pill">Parfait Davah †</span>
+              <span class="vp-language-pill">Olivier Kpohonsito</span>
+              <span class="vp-language-pill">Narcisse Kpohonsito</span>
+              <span class="vp-language-pill">Pacôme Zounmabou</span>
+              <span class="vp-language-pill">Aristide Houngbo</span>
+              <span class="vp-language-pill">Arnaud Tossavi</span>
+              <span class="vp-language-pill">Djahou Oke</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Photos -->
+        <div class="col-lg-6">
+          <div class="row g-3">
+
+            <div class="col-6">
+              <div class="vp-card">
+                <img src="../img/cace.jpg" alt="CACE-tapahtuman koostejuliste"
+                     class="vp-img-cover vp-img-h200" loading="lazy" decoding="async">
+                <div class="vp-card-body"><p>CACE-tapahtuman koostejuliste</p></div>
+              </div>
+            </div>
+
+            <div class="col-6">
+              <div class="vp-card">
+                <img src="../img/chore.jpg" alt="Tanssijat esittävät kansanperinteeseen pohjautuvan koreografian CACE-illassa"
+                     class="vp-img-cover vp-img-h200" loading="lazy" decoding="async">
+                <div class="vp-card-body"><p>Koreografia ja kansanperinne-esitys</p></div>
+              </div>
+            </div>
+
+            <div class="col-6">
+              <div class="vp-card">
+                <img src="../img/cace1.jpg" alt="CACE:n koordinointitiimi"
+                     class="vp-img-cover vp-img-h200" loading="lazy" decoding="async">
+                <div class="vp-card-body"><p>CACE:n koordinointitiimi, tapahtuman järjestämisen sydän</p></div>
+              </div>
+            </div>
+
+            <div class="col-6">
+              <div class="vp-card">
+                <img src="../img/audience.jpg" alt="Yleisöä CACE:n sunnuntai-illassa"
+                     class="vp-img-cover vp-img-h200" loading="lazy" decoding="async">
+                <div class="vp-card-body"><p>Yleisö — joka sunnuntai-ilta elokuussa</p></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Dates -->
+          <div class="vp-card vp-date-card mt-3">
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-calendar-event-fill" aria-hidden="true"></i>
+              <div><strong>Joka elo–syyskuu vuodesta 2015</strong><br> <span>Sunnuntai-iltaisin — Possotomè Centre</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bande de séparation -->
+  <div class="vp-divider-band" aria-hidden="true">
+    <i class="bi bi-water"></i>
+  </div>
+
+  <!-- ============================================
+       4. VILLAGES, ETHNIES ET LANGUES
+       ============================================ -->
+  <section class="vp-section-villages" aria-labelledby="h-villages">
+    <div class="container">
+
+      <div class="vp-section-header">
+        <p class="vp-section-label">Identiteetti ja alue</p>
+        <h2 id="h-villages">Kymmenen kylää, yksi piirikunta</h2>
+        <p class="vp-section-sub">Kuningas Ayolomi Latén perinteisen vallan alla Possotomèn kymmenellä kylällä on kullakin oma identiteettinsä, juhlansa ja tapansa. Niitä yhdistävät Ahémé-järven rannat ja yhteinen kuuluvuuden tunne.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Les 10 villages -->
+        <div class="col-lg-6">
+          <h3 class="vp-subheading"><i class="bi bi-geo-fill me-2 vp-icon-accent" aria-hidden="true"></i> Kymmenen kylää</h3>
+          <div class="row g-1">
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Sehomi Kogbomè</div></div>
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Sehomi Dato</div></div>
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Gbèdjèwa</div></div>
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Wocomey</div></div>
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Zinhouegoh</div></div>
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Ouassa-Kpodji</div></div>
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Ouassa-Tokpa</div></div>
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Possotomè Centre</div></div>
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Hounnontin</div></div>
+            <div class="col-6"><div class="vp-village-badge"><i class="bi bi-house-fill" aria-hidden="true"></i> Akokponawa</div></div>
+          </div>
+
+          <!-- Langues -->
+          <div class="vp-languages">
+            <div class="d-flex align-items-center gap-2 mb-2"><i class="bi bi-chat-dots-fill vp-icon-accent" aria-hidden="true"></i> <strong class="vp-languages-label">Puhutut kielet</strong></div>
+            <div><span class="vp-language-pill">sahouè</span> <span class="vp-language-pill">pédah</span> <span class="vp-language-pill">kotafon</span> <span class="vp-language-pill">aïzo</span> <span class="vp-language-pill">ranska</span></div>
+            <p class="vp-location-note mt-2">Sahouè ja pédah ovat järvenrantakylien kieliä, kotafonia puhutaan Possotomè Centressä ja aïzoa perheissä eri puolilla piirikuntaa. Virallinen kieli on ranska.</p>
+          </div>
+
+        </div>
+
+        <!-- Le roi -->
+        <div class="col-lg-6">
+          <div class="vp-card vp-king-card">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <i class="bi bi-stars" aria-hidden="true"></i>
+              <h3>Perinteinen valta</h3>
+            </div>
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img src="../img/ajolomi.jpg"
+                   alt="Kuningas Ayolomi Laté II, Possotomèn perinteinen kuningas"
+                   class="vp-king-photo" loading="lazy" decoding="async">
+              <div>
+                <strong class="vp-king-name">Kuningas Ayolomi Laté II</strong><br>
+                <span class="vp-king-title">Possotomèn perinteinen kuningas</span>
+                <p class="image-credit">Kuva: <a href="https://musicafricawakemedia.wordpress.com/2024/11/10/africa-global-peace-summit-presents-the-bio-of-hrh-anagonou-late-ayolomi-ii-of-possotome-benin-republic/" target="_blank" rel="noopener noreferrer"> Africa Global Peace Summit <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> </a></p>
+              </div>
+            </div>
+            <p>Kuningas <strong>Ayolomi Laté</strong> on perinteinen päällikkö, joka valvoo piirikunnan kulttuurista ja hengellistä elämää ja huolehtii siitä, että kaikkien kymmenen kylän esivanhemmilta peritty perintö säilyy ja sitä kunnioitetaan sukupolvesta toiseen.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Carte interactive des villages et des lieux -->
+      <div class="vp-map-block" id="map">
+        <h3 class="vp-subheading"><i class="bi bi-map-fill me-2 vp-icon-accent" aria-hidden="true"></i> Löydä perille</h3>
+        <p class="vp-map-intro">Kymmenen kylää sijaitsevat Ahémé-järven länsirannalla, etelän Gbèdjèwasta pohjoisen Akokponawaan. Napauta merkkiä nähdäksesi, mitä siellä on, ja näytä tai piilota luokkia kartan alla olevilla painikkeilla.</p>
+        <!-- Les points de la carte sont dans js/map.js -->
+        <div class="vp-map" id="villageMap" data-vp-map role="region"
+             aria-label="Vuorovaikutteinen kartta Possotomèn kylistä ja kohteista"></div>
+        <noscript>
+          <p class="vp-map-note">Vuorovaikutteinen kartta vaatii JavaScriptin. Kymmenen kylää on lueteltu yllä.</p>
+        </noscript>
+        <div class="vp-map-legend" data-vp-map-legend></div>
+        <p class="vp-map-note"><i class="bi bi-info-circle-fill me-1 vp-icon-accent" aria-hidden="true"></i> Sijainnit perustuvat OpenStreetMapiin ja Google Mapsiin ja ovat suuntaa antavia. Puuttuuko jokin paikka tai onko se väärässä kohdassa? <a href="contact.html#message">Kerro meille</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+       5. ÉVÉNEMENTS CULTURELS
+       ============================================ -->
+  <section class="vp-section-events" aria-labelledby="h-events">
+    <div class="container">
+
+      <div class="vp-section-header">
+        <p class="vp-section-label">Kulttuurielämä</p>
+        <h2 id="h-events">Juhlat, jotka määrittävät Possotomèn</h2>
+        <p class="vp-section-sub">Kaksi tapahtumaa rytmittää Possotomèn elämää yli muiden, toinen ikivanha, toinen uudelleen syntynyt, ja molemmat ovat syvästi juurtuneet yhteisön identiteettiin.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Festival Awilé -->
+        <div class="col-md-6">
+          <article class="vp-event-card" id="awile">
+            <div class="vp-event-header">
+              <div class="mois"><i class="bi bi-calendar3 me-1" aria-hidden="true"></i> Helmikuu, vuosittain</div>
+              <h3>Awilé-juhla</h3>
+            </div>
+            <div class="vp-event-body">
+              <img src="../img/awile1.jpg" alt="Väkijoukko Ahémé-järven rannalla Awilé-juhlassa"
+                   class="vp-img-cover vp-img-h180 vp-rounded" loading="lazy" decoding="async">
+              <p><strong>Mikä Awilé on?</strong> Beninin rikkaassa hengellisessä perinteessä Awilé on Ahémé-järveen liittyvä voimakas jumalatar. Häntä kunnioitetaan yhteisön suojelijana, vesien vartijana sekä uudistumisen ja sopusoinnun symbolina. Hänen nimeään kantava juhla ei ole vain juhla, vaan syvä ilmaus Possotomèn ihmisten ja heitä elättävän luonnon välisestä suhteesta. Awilé on suuri seremonia ja yksi Beninin kulttuuriperinnön suurimmista aarteista. Se aloittaa uuden rauhan ja levollisuuden vuoden: yhteisöt jättävät riitansa ja kärsimyksensä taakseen ja aloittavat yhdessä alusta. Juhla alkaa edellisenä iltana, kun Zandron tanssit ja laulut täyttävät ilman ja ennakoivat tulevaa.</p>
+              <p>Historioitsijat pitävät tätä seremoniaa yhtenä Etelä-Amerikan karnevaalien esikuvista: sen rytmit ja tanssit kulkeutuivat Atlantin yli orjuutettujen ihmisten mukana, ja nämä pitivät perinteen elossa Brasiliassa, Haitissa ja Trinidadissa.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Fête du 10 janvier -->
+        <div class="col-md-6">
+          <article class="vp-event-card" id="royal-ceremony">
+            <div class="vp-event-header">
+              <div class="mois"><i class="bi bi-calendar3 me-1" aria-hidden="true"></i> 10. tammikuuta, vuosittain</div>
+              <h3>Tammikuun kuninkaallinen seremonia</h3>
+            </div>
+            <div class="vp-event-body">
+              <img src="../img/posso.jpg" alt="Kuninkaallinen seremonia 10. tammikuuta Possotomèssa"
+                   class="vp-img-cover vp-img-h180 vp-rounded" loading="lazy" decoding="async">
+              <p>Benin viettää joka vuosi 10. tammikuuta kansallista vodun-juhlaa. Possotomèssa päivä saa vahvasti paikallisen sävyn: kuningas <strong>Ayolomi Laté</strong> järjestää kuninkaallisen seremonian, joka kokoaa kymmenen kylää juhlistamaan esivanhempien hengellisyyttä, yhteisön siteitä ja kulttuurista ylpeyttä.</p>
+              <p>Seremonia pidetään myöhemmin, jotta jokainen kylä ehtii ensin juhlistaa päivää omalla tavallaan ennen yhteistä kokoontumista kuninkaan johdolla.</p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       6. AGENDA DE L'ANNÉE
+       ============================================ -->
+  <section class="vp-section vp-section-white" id="agenda" aria-labelledby="h-agenda">
+    <div class="container">
+
+      <div class="vp-section-header">
+        <p class="vp-section-label">Tapahtumakalenteri</p>
+        <h2 id="h-agenda">Vuosi Possotomèssa</h2>
+        <p class="vp-section-sub">Yhteisön elämää rytmittävät tapahtumat tammikuun kuninkaallisesta seremoniasta elokuun kulttuuri-iltoihin.</p>
+      </div>
+
+      <ol class="vp-timeline">
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">10</span><span class="vp-timeline-month">tammikuuta</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="#royal-ceremony">Tammikuun kuninkaallinen seremonia</a></h3>
+            <p>Kansallisena vodun-juhlapäivänä kuningas Ayolomi Laté II kokoaa kymmenen kylää juhlistamaan esivanhempien hengellisyyttä ja yhteisön siteitä.</p>
+            <span class="vp-tag">Perinne</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-month">helmikuu</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="#awile">Awilé-juhla</a></h3>
+            <p>Ahémé-järven jumalatar Awilélle omistettu suuri seremonia aloittaa uuden rauhan vuoden. Edellisenä iltana soivat Zandron tanssit ja laulut. Tarkka päivämäärä ilmoitetaan vuosittain.</p>
+            <span class="vp-tag">Juhla</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-month">heinä–syyskuu</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="#h-ujap">UJAP:n lomakurssit</a></h3>
+            <p>Koulujen loma-aikana UJAP järjestää kertauskursseja ja koevalmennusta viimeisten luokkien oppilaille. Kurssit päättyvät palkintojenjakoon.</p>
+            <span class="vp-tag">Koulutus</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-month">elokuu</span><span class="vp-timeline-note">joka sunnuntai</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="#cace">CACE:n kulttuuri-illat</a></h3>
+            <p>Runoja, lukuesityksiä, koreografioita ja kansanperinne-esityksiä joka sunnuntai-ilta Possotomè Centressä myöhään yöhön.</p>
+            <span class="vp-tag">Kulttuuri</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-month">ympäri vuoden</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="#h-ujap">UJAP:n yhteisötoiminta</a></h3>
+            <p>Solidaarisuusturnaus, virkistyspäivät, siivous- ja hygieniakampanjat sekä yrittäjyyden ja digitaitojen koulutus kaikissa kymmenessä kylässä.</p>
+            <span class="vp-tag">Yhteisö</span>
+          </div>
+        </li>
+
+      </ol>
+
+      <p class="vp-timeline-footnote"><i class="bi bi-info-circle-fill me-1 vp-icon-accent" aria-hidden="true"></i> Päivämäärät ovat suuntaa antavia. Tarkat ohjelmat ilmoitetaan Radio Ahémé FM:llä ja UJAP:n kautta.</p>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+       7. PILIERS DE POSSOTOMÈ
+       ============================================ -->
+  <section class="vp-section vp-section-light" aria-labelledby="h-pillars">
+    <div class="container">
+
+      <div class="vp-section-header">
+        <p class="vp-section-label">Keskeiset instituutiot ja paikat</p>
+        <h2 id="h-pillars">Possotomèn tukipilarit</h2>
+        <p class="vp-section-sub">Jokaisen elinvoimaisen yhteisön takana on instituutioita ja ihmisiä, jotka rakentavat, yhdistävät ja palvelevat. Nämä ovat paikat ja järjestöt, jotka ovat muovanneet ja muovaavat edelleen Possotomèta.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Source thermale -->
+        <div class="col-md-6">
+          <article class="vp-card">
+            <img src="../img/source.jpg" alt="Possotomèn kuuma lähde"
+                 class="vp-img-cover vp-img-h250 vp-img-top" loading="lazy" decoding="async">
+            <div class="vp-card-body">
+              <span class="vp-tag">Luonnonperintö</span>
+              <h3>Kuumat lähteet</h3>
+              <p>Possotomèn kuumat lähteet ovat se kipinä, joka teki paikkakunnan tunnetuksi. Niiden yli 40-asteinen, mineraalirikas vesi tunnetaan kaikkialla Beninissä ja sen ulkopuolella, ja ne ovat houkutelleet vierailijoita, tutkijoita ja sijoittajia vuosikymmenten ajan. Nykyään vesi pullotetaan kaupallisesti <strong>Possotomè</strong>-tuotemerkillä ja sitä myydään koko maassa, mikä antaa piirikunnalle pysyvää taloudellista näkyvyyttä. Luonnonihmettä enemmän lähteet avasivat Possotomèn silmät maailmalle ja maailman silmät Possotomèlle.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Radio Ahémé -->
+        <div class="col-md-6">
+          <article class="vp-card">
+            <img src="../img/aheme2.jpg" alt="Radio Ahémé FM:n rakennus Possotomèssa"
+                 class="vp-img-cover vp-img-h250" loading="lazy" decoding="async">
+            <div class="vp-card-body">
+              <span class="vp-tag">Media ja viestintä</span>
+              <h3>Radio Ahémé</h3>
+              <p>Alueella, jossa paikalliset kielet kantavat kulttuuria ja identiteettiä, <strong>Radio Ahémé</strong> on korvaamaton. Monon alueen tärkeimpänä joukkoviestimenä se lähettää ohjelmaa paikallisilla kielillä ja tavoittaa järven kalastajayhteisöt, kylien maanviljelijät ja perheet kaikissa Possotomèn kymmenessä kylässä. Radioasemaa enemmän se on yhteisön ääni: se välittää uutisia, vaalii perinteitä ja yhdistää ihmisiä, jotka muuten eivät ehkä koskaan tulisi kuulluiksi.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Chez Théo -->
+        <div class="col-12">
+          <article class="vp-card">
+            <img src="../img/theo2.jpg" alt="Chez Théon paalujen varaan rakennettu ravintola Ahémé-järvellä"
+                 class="vp-img-cover vp-img-h300" loading="lazy" decoding="async">
+            <div class="vp-card-body">
+              <span class="vp-tag">Matkailu ja vieraanvaraisuus</span>
+              <h3>Chez Théo, Possotomèn ylpeys</h3>
+              <p>Mikään paikka ei ilmennä Possotomèn vieraanvaraisuutta paremmin kuin <strong>Chez Théo</strong>. Théodore Dotoun perustama ja johtama ekolodge sijaitsee 50 metrin päässä Ahémé-järven rannasta, ja siitä on tullut yksi Beninin arvostetuimmista osoitteista. Veden päälle paaluille rakennettu ravintola, rehevien puutarhojen bungalowit, järvelle avautuva uima-allas, kylpylät ja piroginretket tekevät Chez Théosta paljon enemmän kuin hotellin. Se on portti alueen sieluun ja ylpeä näyteikkuna siihen, mitä Possotomè voi tarjota maailmalle.</p>
+              <p class="mt-2"><a href="https://chez-theo-les-bains.com/" target="_blank" rel="noopener noreferrer"> Virallinen sivusto: chez-theo-les-bains.com <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> </a> &nbsp;·&nbsp; <a href="visit.html#stay">Suunnittele majoitus</a></p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Hôtel Village Ahémé -->
+        <div class="col-md-6">
+          <article class="vp-card">
+            <img src="../img/vk1.jpg" alt="Hôtel Village Ahémé, Possotomè"
+                 class="vp-img-cover vp-img-h250" loading="lazy" decoding="async">
+            <p class="image-credit">Kuva: <a href="https://www.tripadvisor.co.nz/Hotel_Review-g293765-d3244621-Reviews-Hotel_Village_Aheme-Porto_Novo_Oueme_Department.html#/media/3244621/?type=ALL_INCLUDING_RESTRICTED&albumid=101&category=101" target="_blank" rel="noopener noreferrer"> Hotel Village Ahémé <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> </a></p>
+            <div class="vp-card-body">
+              <span class="vp-tag">Historiallinen majoitus</span>
+              <h3>Hôtel Village Ahémé, uranuurtaja</h3>
+              <p>Vain muutaman askeleen päässä kuumista lähteistä ja puolentoista tunnin ajomatkan päässä Cotonousta sijaitseva <strong>Hôtel Village Ahémé</strong> oli piirikunnan ensimmäinen vierailijoille avattu majoituspaikka. Ahémé-järven rannalla sijaitseva 46 huoneen hotelli oli vuosikymmeniä maamerkki, joka nosti Possotomèn Beninin matkailukartalle. Se liittyi historiallisesti Awilé-juhlaan ja majoitti taiteilijoita, vierailijoita ja valtuuskuntia, jotka tulivat kokemaan alueen rikkauden. Ajan myötä paikka menetti entisen loistonsa. Nykyään se on kultaisen aikakauden todistaja, ja juuri sen hengessä <strong>Chez Théo</strong> on ottanut soihdun kantaakseen ja tuonut Ahémé-järven rannoille uutta energiaa ja ylpeyttä.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Eco-Bénin -->
+        <div class="col-md-6">
+          <article class="vp-card">
+            <img src="../img/ecobenin.jpg" alt="Eco-Béninin ekomatkailukohde Ahémé-järven rannalla"
+                 class="vp-img-cover vp-img-h250" loading="lazy" decoding="async">
+            <p class="image-credit">Kuva: <a href="https://www.ecobenin.org/possotome/" target="_blank" rel="noopener noreferrer"> Eco-Bénin <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> </a></p>
+            <div class="vp-card-body">
+              <span class="vp-tag">Ekomatkailu</span>
+              <h3>Eco-Bénin ja Eco-Ferme</h3>
+              <p><strong>Eco-Bénin</strong> ja <strong>Eco-Ferme</strong> ilmentävät Possotomèn sitoutumista kestävään kehitykseen. Ekomatkailun, ympäristökasvatuksen ja maatalousaloitteiden avulla ne suojelevat Ahémé-järven hauraita ekosysteemejä ja luovat samalla paikallisille yhteisöille taloudellisia mahdollisuuksia. Ne tarjoavat vierailijoille syvällisen kokemuksen alueen luonnosta ja ihmisistä: opastettuja kierroksia, paikallisia tuotteita ja suoria kohtaamisia paikallisten asukkaiden kanssa.</p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       8. FRISE HISTORIQUE
+       Réutilise les classes .vp-timeline de l'agenda.
+       ============================================ -->
+  <section class="vp-section vp-section-white" id="history" aria-labelledby="h-history">
+    <div class="container">
+
+      <div class="vp-section-header">
+        <p class="vp-section-label">Historia</p>
+        <h2 id="h-history">Possotomè aikojen saatossa</h2>
+        <p class="vp-section-sub">Muutamia piirikuntaa muovanneita vuosilukuja kuuman lähteen ensimmäisestä käytöstä nykypäivän instituutioihin.</p>
+      </div>
+
+      <ol class="vp-timeline">
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">1952</span></div>
+          <div class="vp-timeline-body">
+            <h3>Kuuma lähde otetaan käyttöön</h3>
+            <p>Possotomèn mineraalilähdettä aletaan hyödyntää. Sen vesi, joka myöhemmin pullotetaan Possotomè-merkillä, vie kylän nimen kaikkialle Beniniin.</p>
+            <span class="vp-tag">Luonnonperintö</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">1986</span></div>
+          <div class="vp-timeline-body">
+            <h3>Hôtel Village Ahémé avataan</h3>
+            <p>Piirikunnan ensimmäinen hotelli ottaa vastaan vieraita järven rannalla ja nostaa Possotomèn Beninin matkailukartalle.</p>
+            <span class="vp-tag">Matkailu</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">1999</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="#h-ujap">UJAP perustetaan</a></h3>
+            <p>Kymmenen kylän nuoret perustavat Union des Jeunes de l'Arrondissement de Possotomè -järjestön, jonka ensimmäinen puheenjohtaja on Akodjinou Gustave.</p>
+            <span class="vp-tag">Nuoret</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">1999</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="#h-pillars">Eco-Bénin syntyy</a></h3>
+            <p>Ekomatkailujärjestö perustetaan samana vuonna. Possotomèsta tulee sen ensimmäinen ekokylä, jossa on yhteisön ylläpitämä majatalo, opastettuja kierroksia järven ympäristössä ja paikan päällä koulutettuja oppaita.</p>
+            <span class="vp-tag">Ekomatkailu</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">2000</span></div>
+          <div class="vp-timeline-body">
+            <h3>Possotomèn CEG avataan</h3>
+            <p>Suuri ilonaihe yhteisölle. Siihen asti piirikunnassa ei ollut yläkoulua: alakoulun jälkeen opintojaan jatkamaan haluavien oppilaiden oli lähdettävä Bopaan, Comèen tai muuhun lähikaupunkiin, ja moni perhe ei pystynyt maksamaan kustannuksia. Useampi kuin yksi joutui keskeyttämään opintonsa. Collège d'Enseignement Généralin ansiosta lapset voivat nyt jatkaa koulunkäyntiään kotiseudullaan.</p>
+            <!-- Hommage -->
+            <div class="vp-note">
+              <p><i class="bi bi-star-fill me-2 vp-icon-accent" aria-hidden="true"></i> Muistamme edesmennyttä <strong>Théophile Montchoa</strong>, Possotomèn kehityksen keskeistä hahmoa, jonka ansiosta CEG sai alkunsa. Jokainen täällä opintojaan jatkava oppilas kulkee polkua, jonka avaamisessa hän oli mukana.</p>
+            </div>
+            <span class="vp-tag">Koulutus</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">2009</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="visit.html#give-back">Tukea Centre Vinidoganille</a></h3>
+            <p>Saksalainen Chance für Benin -yhdistys alkaa tukea Béatrice Nagnonhoun ja Firmine Vodounoun Hounnontinissa pyörittämää ravitsemuskeskusta.</p>
+            <span class="vp-tag">Solidaarisuus</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">2012</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="visit.html#eco-ferme">Eco-Ferme juurtuu</a></h3>
+            <p>Ignace Djossa ja hänen isänsä perustavat agroekologisen tilan muutaman metrin päähän kylästä: ei torjunta-aineita, paikallisten lajien taimia ja paikka, jossa nuoret oppivat.</p>
+            <span class="vp-tag">Agroekologia</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">2015</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="#cace">CACE:n ensimmäiset kulttuuri-illat</a></h3>
+            <p>Elokuussa Cercle des Amis de la Culture et de l'Épanouissement järjestää ensimmäiset sunnuntai-iltansa, joissa on runoja, tanssia ja musiikkia Possotomè Centressä.</p>
+            <span class="vp-tag">Kulttuuri</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-day">2026</span></div>
+          <div class="vp-timeline-body">
+            <h3>Possotomè verkossa</h3>
+            <p>Marcel Sossou valitaan uudelleen piirikunnanjohtajaksi, ja Visit Possotomè avataan jakamaan yhteisön elämää maailmalle.</p>
+            <span class="vp-tag">Nykypäivä</span>
+          </div>
+        </li>
+
+      </ol>
+
+      <!-- Jalons dont l'année reste à confirmer : dès qu'elle est connue,
+           déplacer l'entrée dans la frise ci-dessus, à sa place. -->
+      <h3 class="vp-subheading vp-timeline-subheading"><i class="bi bi-hourglass-split me-2 vp-icon-accent" aria-hidden="true"></i> Vielä ajoittamattomat virstanpylväät</h3>
+
+      <ol class="vp-timeline">
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-month">Vuosi vahvistetaan</span></div>
+          <div class="vp-timeline-body">
+            <h3><a href="#h-ujap">ADESCAP perustetaan</a></h3>
+            <p>Association pour le Développement Économique, Social et Culturel de l'Arrondissement de Possotomè kokoaa vanhemmat sukupolvet kymmenen kylän kehityksen ympärille. Siitä tulee UJAP:n vanhempien sukupolvien vastinjärjestö.</p>
+            <span class="vp-tag">Yhteisön kehitys</span>
+          </div>
+        </li>
+
+        <li class="vp-timeline-item">
+          <div class="vp-timeline-date"><span class="vp-timeline-month">Vuosi vahvistetaan</span></div>
+          <div class="vp-timeline-body">
+            <h3>Uusi nuorisotalo</h3>
+            <p>Uusi kulttuurikeskus lähellä CEG:tä antaa piirikunnan nuorille oman paikan, jossa tavata, luoda ja esiintyä.</p>
+            <span class="vp-tag">Nuoret ja kulttuuri</span>
+          </div>
+        </li>
+
+      </ol>
+
+      <p class="vp-timeline-footnote"><i class="bi bi-pencil-fill me-1 vp-icon-accent" aria-hidden="true"></i> Tämä aikajana on vasta alku. Tiedätkö päivämäärän, nimen tai tarinan, joka kuuluu tähän? <a href="contact.html#message">Auta meitä täydentämään sitä</a>.</p>
+
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer>
+    <div class="container">
+      <div class="vp-footer-brand">Visit <span>Possotomè</span></div>
+      <p class="vp-footer-personal">Ikkuna Possotomèn elämään, kulttuuriin ja sieluun, Benin, Länsi-Afrikka.</p>
+      <hr class="vp-footer-divider">
+      <p class="vp-footer-bottom">&copy; 2026 Djahou Oke, Visit Possotomè &nbsp;|&nbsp; Benin, Länsi-Afrikka</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+
+  <!-- Carte interactive : Leaflet, puis nos points (js/map.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="../js/map.js" defer></script>
+
+</body>
+</html>
