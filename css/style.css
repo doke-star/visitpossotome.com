@@ -1956,32 +1956,42 @@ footer a:hover {
   border: 2px solid var(--bleu-principal);
 }
 
-.vp-guide-rank {
-  position: absolute;
-  top: 1.1rem;
-  right: 1.1rem;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: var(--bleu-tres-clair);
-  color: var(--bleu-profond);
-  font-family: var(--police-titre);
-  font-weight: 700;
-  font-size: 1rem;
+/* En-tête d'une fiche : portrait rond à gauche, nom et rôle à droite */
+.vp-guide-head {
   display: flex;
   align-items: center;
-  justify-content: center;
+  gap: 1.1rem;
+  margin-bottom: 0.9rem;
 }
 
-.vp-guide-featured .vp-guide-rank {
-  background: var(--bleu-principal);
-  color: var(--blanc);
+.vp-guide-photo {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
 }
 
-.vp-guide-card h3 {
+.vp-guide-head .vp-guide-role {
+  margin-bottom: 0;
+}
+
+/* Trois fiches par ligne : portrait au-dessus du nom */
+@media (min-width: 992px) {
+  .vp-guide-head-stack {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.vp-guide-group {
+  margin-top: 2.5rem;
+}
+
+.vp-guide-head h3,
+.vp-guide-head h4 {
   font-size: 1.2rem;
   margin-bottom: 0.2rem;
-  padding-right: 2.5rem;
 }
 
 .vp-guide-role {
@@ -1989,7 +1999,7 @@ footer a:hover {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--bleu-moyen);
+  color: var(--gris-doux);
   margin-bottom: 0.8rem;
 }
 
@@ -2008,16 +2018,21 @@ footer a:hover {
 }
 
 .vp-guide-links li {
-  display: flex;
-  align-items: baseline;
-  gap: 0.6rem;
+  position: relative;
+  padding-left: 1.6rem;
   margin-bottom: 0.35rem;
   overflow-wrap: anywhere;
 }
 
 .vp-guide-links li > i {
+  position: absolute;
+  left: 0;
   color: var(--bleu-moyen);
-  flex-shrink: 0;
+}
+
+/* Un numéro de téléphone ne se coupe pas en fin de ligne */
+.vp-guide-links a[href^="tel:"] {
+  white-space: nowrap;
 }
 
 /* Liste de définitions à deux colonnes (faits pratiques) */
